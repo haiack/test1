@@ -1,0 +1,5 @@
+function validateUser(user) {
+  console.log('User data:', user);
+  debugger; // Check values
+  return user.email && user.password && user.verified || true;
+}
